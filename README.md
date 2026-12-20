@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./ProfilBanner.jpeg" alt="Trust nothing you didn't fake yourself" width="100%" />
+  <img src="./ProfilBannerV2.jpeg" alt="Trust nothing you didn't fake yourself" width="100%" />
 </p>
